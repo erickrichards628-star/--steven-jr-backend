@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/erickrichards628@gmail.com/furniture-backend
+    - /bin/cp -R dist $DEPLOYPATH/
+     - /bin/cp package.json $DEPLOYPATH/
+    - /bin/cp package-lock.json $DEPLOYPATH/
